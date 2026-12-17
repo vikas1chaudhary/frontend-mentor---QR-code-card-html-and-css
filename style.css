@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    background-color: hsl(212, 45%, 89%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.qr-container{
+    padding: 5px;
+    border-radius: 20px;
+    height: 75%;
+    width: 22%;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+.qr-container img{
+    height: 60%;
+    width: 90%;
+    border-radius: 20px;
+    object-fit: cover;
+    object-position: center;
+}
